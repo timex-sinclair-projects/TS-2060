@@ -3,3 +3,5 @@ This directory contains the files for the 2060 Claude context. It does not dupli
 12June2025: updated the TS2060ProgrammingInfo.odt document
 13June2025: updated the TS2060ProgrammingInfo.odt document
             uploaded PFs of V2 PCB
+19June2025: uploaded ts2060_pico_controller_jlb.py which contains changes to speed up FPGA configuration and 
+fixes a problem with writing to the SRAM. This can be used to boot a core.
